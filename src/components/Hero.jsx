@@ -1,5 +1,5 @@
 import { HERO_CONTENT } from "../constants";
-import profilePic from "../assets/Profile.jpg";
+import laf from "../assets/laf.jpg";
 import { motion } from "framer-motion";
 
 const container = (delay) => ({
@@ -49,7 +49,7 @@ const Hero = () => {
               initial={{ x: 100, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
               transition={{ duration: 1, delay: 1.2 }}
-              src={profilePic}
+              src={laf}
               alt="Lafiotis Nikolaos"
               className="w-72 h-72 object-cover rounded-full shadow-2xl border-4 border-white/20 backdrop-blur-sm"
             />

@@ -3,10 +3,11 @@ import AsMa from "../assets/projects/AsMa.jpg";
 import project3 from "../assets/projects/project-3.jpg";
 import MovieTheater from "../assets/projects/MovieTheater.jpg";
 import Airbnb from "../assets/projects/Airbnb.jpg";
+import foodapp from "../assets/projects/foodapp.jpg";
 
-export const HERO_CONTENT = `Hey there, I am Nikos and I am a software engineer, a QA engineer and linux Sysadmin.`;
+export const HERO_CONTENT = `Hey there, I am Nikos and I am a software engineer, a QA engineer and DevOps engineer.`;
 
-export const ABOUT_TEXT = `I am a dedicated full stack developer with a passion for creating web applications. Since 2018 when I first started my coding courses through university, I have worked with a variety of technologies, including React, Next.js, Node.js, Java, Typescript, PostgreSQL, Firebase, MongoDB and Playwright. My journey in web development began in university, and it has evolved into a lifetime passion where I continuously try to learn new things. I also have plenty of knowlegde on System administration with linux. Outside of coding, I have good Project Managment knowledge on optical fiber.`;
+export const ABOUT_TEXT = `I am a dedicated full stack developer with a passion for creating web applications. Since 2018 when I first started my coding courses through university, I have worked with a variety of technologies, including React, Next.js, Node.js, Java, Typescript, PostgreSQL, Firebase, MongoDB and Playwright. My journey in web development began in university, and it has evolved into a lifetime passion where I continuously try to learn new things. I also have plenty of knowlegde on System administration with linux. I have MSc degree in Information and Electronic Engineering and certifications of DevOps from Zero to Mastery academy and Tech Pro Academy. Outside of coding, I have good Project Managment knowledge on optical fiber.`;
 
 export const EXPERIENCES = [
   {
@@ -80,6 +81,20 @@ export const PROJECTS = [
       "Ical",
       "Stripe",
       "Docker",
+    ],
+  },
+  {
+    title: "Salloniki Grill",
+    image: foodapp,
+    description:
+      "An app like efood for Salloniki Grill reasturant based in Cologne.",
+    technologies: [
+      "Typescript",
+      "Tailwind",
+      "React",
+      "Next",
+      "Stripe",
+      "Supabase",
     ],
   },
 ];
